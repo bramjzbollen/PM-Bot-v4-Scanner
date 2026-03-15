@@ -1,0 +1,25 @@
+{
+  "name": "pm-bot-v4-scanner",
+  "version": "4.0.0",
+  "description": "Polymarket-Native Edge Scanner - Only bet when you have proven edge vs market odds",
+  "main": "pm-scanner-daemon-v4.cjs",
+  "scripts": {
+    "start": "node pm-scanner-daemon-v4.cjs"
+  },
+  "keywords": [
+    "polymarket",
+    "trading",
+    "edge",
+    "kelly-criterion",
+    "orderbook",
+    "prediction-markets"
+  ],
+  "author": "Bram Bollen",
+  "license": "MIT",
+  "dependencies": {
+    "ccxt": "^4.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
